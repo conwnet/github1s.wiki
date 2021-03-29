@@ -35,7 +35,7 @@ Of course, please let us know by [creating an Issue](https://github.com/conwnet/
 | 🤩 | File change history |
 | 🤩 | Jump to definition of symbols |
 | 🤩 | GitHub Gists |
-| 🤩 | Modify code and create a PR online |
+| 🤩 | Modify code and create a PR/commit online |
 | 🤩 | Work with other SCM platform (GitHub Enterprise/GitLab/Bitbucket/...) |
 
 ## User/Developer Experience
