@@ -29,9 +29,9 @@ Of course, please let us know by [creating an Issue](https://github.com/conwnet/
 | ✅ | File Search (Ctrl/Command + P) |
 | ✅ | Code Search (Ctrl/Command + Shift + F) by Sourcegraph |
 | ✅ | GitHub Pull Request (diff the code of a pull request) |
-| 🏃‍♂️ | GitHub Commit (diff the code of a commit) |
+| ✅ | GitHub Commit (diff the code of a commit) |
 | 🤩 | Compare the code of different refs |
-| 🤩 | Git blame of a file |
+| 🏃‍♂️ | Git blame of a file |
 | 🤩 | File change history |
 | 🤩 | Jump to definition of symbols |
 | 🤩 | GitHub Gists |
