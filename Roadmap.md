@@ -44,5 +44,5 @@ Of course, please let us know by [creating an Issue](https://github.com/conwnet/
 |--|--|
 | 🤩 | Use [Web Application Flow](https://docs.github.com/en/developers/apps/authorizing-oauth-apps#web-application-flow) for GitHub Authorization |
 | 🤩 | GitHub1s Extension for VS Code Desktop IDE |
-| 🤩 | Precompile the VS Code source for building github1s faster |
+| ✅ | Precompile the VS Code source for building github1s faster |
 | 🤩 | Improve the documation includes the Deployment, Contributes, .etc |
