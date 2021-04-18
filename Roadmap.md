@@ -31,7 +31,7 @@ Of course, please let us know by [creating an Issue](https://github.com/conwnet/
 | ✅ | GitHub Pull Request (diff the code of a pull request) |
 | ✅ | GitHub Commit (diff the code of a commit) |
 | 🤩 | Compare the code of different refs |
-| 🏃‍♂️ | Git blame of a file |
+| ✅ | Git blame of a file |
 | ✅ | File change history |
 | 🤩 | Jump to definition of symbols |
 | 🤩 | GitHub Gists |
@@ -42,7 +42,7 @@ Of course, please let us know by [creating an Issue](https://github.com/conwnet/
 
 | Status | Description |
 |--|--|
-| 🤩 | Use [Web Application Flow](https://docs.github.com/en/developers/apps/authorizing-oauth-apps#web-application-flow) for GitHub Authorization |
+| 🏃‍♂️ | Use [Web Application Flow](https://docs.github.com/en/developers/apps/authorizing-oauth-apps#web-application-flow) for GitHub Authorization |
 | 🤩 | GitHub1s Extension for VS Code Desktop IDE |
 | ✅ | Precompile the VS Code source for building github1s faster |
 | 🤩 | Improve the documentation includes the Deployment, Contributes, .etc |
