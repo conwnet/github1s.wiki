@@ -33,10 +33,11 @@ Of course, please let us know by [creating an Issue](https://github.com/conwnet/
 | 🤩 | Compare the code of different refs |
 | ✅ | Git blame of a file |
 | ✅ | File change history |
-| 🏃‍♂️ | Jump to definition of symbols |
+| ✅ | Jump to definition of symbols |
 | 🤩 | GitHub Gists |
 | 🤩 | Modify code and create a PR/commit online |
 | 🤩 | Work with other SCM platform (GitHub Enterprise/GitLab/Bitbucket/...) |
+| 🏃‍♂️ | Support for native VSCode extensions |
 
 ## User/Developer Experience
 
