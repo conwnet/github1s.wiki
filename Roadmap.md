@@ -36,8 +36,8 @@ Of course, please let us know by [creating an Issue](https://github.com/conwnet/
 | ✅ | Jump to definition of symbols |
 | 🤩 | GitHub Gists |
 | 🤩 | Modify code and create a PR/commit online |
-| 🤩 | Work with other SCM platform (GitHub Enterprise/GitLab/Bitbucket/...) |
-| 🏃‍♂️ | Support for native VSCode extensions |
+| 🏃‍♂️ | Work with other SCM platform (GitHub Enterprise/GitLab/Bitbucket/...) |
+| ✅ | Support for native VSCode extensions |
 
 ## User/Developer Experience
 
