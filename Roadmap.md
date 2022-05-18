@@ -30,6 +30,7 @@ Of course, please let us know by [creating an Issue](https://github.com/conwnet/
 | ✅ | Code Search (Ctrl/Command + Shift + F) by Sourcegraph |
 | ✅ | GitHub Pull Request (diff the code of a pull request) |
 | ✅ | GitHub Commit (diff the code of a commit) |
+| ✅ | GitHub File History |
 | 🤩 | Compare the code of different refs |
 | ✅ | Git blame of a file |
 | ✅ | File change history |
